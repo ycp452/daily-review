@@ -1,0 +1,144 @@
+{
+  "articleDate": "2026-12-04",
+  "articleLink": "https://learngerman.dw.com/de/04122026-kurz-und-leicht-nachrichten-zum-deutschlernen/a-80141821",
+  "articles": [
+    {
+      "title": "Russische Angriffe auf Kyjiw und Saporischja",
+      "text": "Russland hat den dritten Tag in Folge die ukrainische Hauptstadt Kyjiw angegriffen. Mindestens vier Menschen sind gestorben. Außerdem gibt es Berichte darüber, dass in der südlichen Stadt Saporischschja sechs Menschen bei russischen Angriffen gestorben sind. Erst gestern hat ein russischer Angriff die deutsche Botschaft in Kyjiw beschädigt. Berlin hat den russischen Botschafter einbestellt. Moskau sagt, dass Russland die deutsche Botschaft nicht gezielt angegriffen hat.\n\n",
+      "vocab": [
+        {
+          "german": "in Folge",
+          "explanation": "einer nach dem anderen",
+          "id": "1"
+        },
+        {
+          "german": "etwas an|greifen",
+          "explanation": "plötzlich Gewalt gegen etwas anwenden, zum Beispiel mit Bomben (Substantiv: der Angriff)",
+          "id": "2"
+        },
+        {
+          "german": "Bericht, -e (m.)",
+          "explanation": "etwas, das jemand erzählt oder schreibt",
+          "id": "3"
+        },
+        {
+          "german": "Botschaft, -en (f.)",
+          "explanation": "hier: eine offizielle Stelle: sie vertritt oder repräsentiert ein Land in einem anderen Land (Person: die Botschafterin/der Botschafter)",
+          "id": "4"
+        },
+        {
+          "german": "etwas beschädigen",
+          "explanation": "etwas (teilweise) kaputtmachen",
+          "id": "5"
+        },
+        {
+          "german": "eine Botschafterin/einen Botschafter ein|bestellen",
+          "explanation": "sagen, dass der Botschafter eines Landes kommen soll, weil man mit ihm sprechen möchte",
+          "id": "6"
+        },
+        {
+          "german": "gezielt",
+          "explanation": "so, dass etwas das Ziel ist",
+          "id": "7"
+        }
+      ]
+    },
+    {
+      "title": "UN: Stärkster El Niño seit Beginn der Aufzeichnungen",
+      "text": "Die UN sagen, dass der aktuelle El Niño der stärkste seit Beginn der Aufzeichnungen ist. Die Welt, die sowieso schon zu heiß ist, wird so zu einem planetarischen Schnellkochtopf, sagt UN-Generalsekretär Antonio Guterres. Die Folgen des Wetterphänomens El Niño für die Temperaturen und Niederschläge und für die Meere auf der ganzen Welt werden wahrscheinlich bis weit in das Jahr 2027 dauern. Die UN sagen, dass deshalb vielleicht 49 Millionen Menschen nicht genug Lebensmittel haben werden.\n\n",
+      "vocab": [
+        {
+          "german": "Aufzeichnung, -en (f.)",
+          "explanation": "hier: die offizielle Dokumentation von Wetterinformationen",
+          "id": "8"
+        },
+        {
+          "german": "sowieso schon",
+          "explanation": "ohne, dass etwas Bestimmtes passiert",
+          "id": "9"
+        },
+        {
+          "german": "planetarisch",
+          "explanation": "als Planet; hier: als Erde",
+          "id": "10"
+        },
+        {
+          "german": "Schnellkochtopf, Schnellkochtöpfe (m.)",
+          "explanation": "ein Topf: er wird besonders heiß und man kann besonders schnell damit kochen",
+          "id": "11"
+        },
+        {
+          "german": "UN-Generalsekretär, -e/UN-Generalsekretärin, -nen",
+          "explanation": "die Chefin/der Chef der UNO",
+          "id": "12"
+        },
+        {
+          "german": "Folge, -n (f.)",
+          "explanation": "hier: der Effekt: etwas passiert, weil etwas anderes passiert ist",
+          "id": "13"
+        },
+        {
+          "german": "Phänomen, -e (m.)",
+          "explanation": "etwas Besonderes: man kann sehen, hören oder fühlen, dass etwas passiert",
+          "id": "14"
+        },
+        {
+          "german": "Niederschlag, Niederschläge (m.)",
+          "explanation": "Schnee, Regen oder andere Formen von Wasser, das vom Himmel kommt",
+          "id": "15"
+        }
+      ]
+    },
+    {
+      "title": "Huang räumt Schmuggel von Nvidia-Chips ein",
+      "text": "Jensen Huang hat eingeräumt, dass ein Schmuggel von Computern mit Nvidia-Chips nach China stattgefunden hat. Der alte und neue Chef des Chipherstellers musste vor dem US-Kongress auf Fragen antworten, zum Beispiel zu seiner Affäre mit einer mutmaßlichen chinesischen Spionin. Huang sagt noch immer, dass die Frau von ihm keine sensiblen Informationen bekommen hat.\n\n",
+      "vocab": [
+        {
+          "german": "etwas ein|räumen",
+          "explanation": "sagen, dass etwas wahr ist, obwohl man das nicht gern sagen möchte",
+          "id": "16"
+        },
+        {
+          "german": "Schmuggel (m., nur Singular)",
+          "explanation": "ein verbotene Handlung: jemand bringt oder verkauft etwas in ein anderes Land. Der Staat soll das nicht bemerken.",
+          "id": "17"
+        },
+        {
+          "german": "Chip, -s (m.)",
+          "explanation": "hier: wichtige Bauteile für moderne Computer-Technologie",
+          "id": "18"
+        },
+        {
+          "german": "Hersteller, - (m.)",
+          "explanation": "hier: eine Firma: sie produziert etwas",
+          "id": "19"
+        },
+        {
+          "german": "Kongress, -e (m.)",
+          "explanation": "hier: das US-amerikanische Parlament",
+          "id": "20"
+        },
+        {
+          "german": "Affäre, -n (f.)",
+          "explanation": "hier: eine Beziehung zu einer Person, während man mit einer anderen Person verheiratet ist",
+          "id": "21"
+        },
+        {
+          "german": "mutmaßlich",
+          "explanation": "wahrscheinlich",
+          "id": "22"
+        },
+        {
+          "german": "Spion, -e/Spionin, -nen",
+          "explanation": "eine Person: sie sammelt geheime Informationen und gibt sie zum Beispiel an ein anderes Land weiter",
+          "id": "23"
+        },
+        {
+          "german": "sensibel",
+          "explanation": "hier: so, dass etwas nur wenige Personen wissen sollen",
+          "id": "24"
+        }
+      ]
+    }
+  ]
+}
