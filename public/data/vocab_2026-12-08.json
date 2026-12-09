@@ -1,0 +1,134 @@
+{
+  "articleDate": "2026-12-08",
+  "articleLink": "https://learngerman.dw.com/de/08122026-kurz-und-leicht-nachrichten-zum-deutschlernen/a-80168957",
+  "articles": [
+    {
+      "title": "Malaysia: Abschiebungen nach Myanmar",
+      "text": "Malaysia hat etwa 1400 Menschen nach Myanmar zurückgeschickt. Schon im September hat es Abschiebungen gegeben, weitere sind geplant. Malaysia sagt: In den Einwanderungszentren gibt es keinen Platz mehr. Vielleicht sind unter den Menschen auch Rohingya. Das ist eine muslimische Gruppe in Myanmar. In dem Land gibt es einen Bürgerkrieg. Ein internationales Gericht hat gesagt: Myanmar hat einen Völkermord an den Rohingya begangen.\n\n",
+      "vocab": [
+        {
+          "german": "jemanden zurück|schicken",
+          "explanation": "als Staat eine Person in ihr Land bringen: sie will aber in dem anderen Land bleiben",
+          "id": "1"
+        },
+        {
+          "german": "Abschiebung, -en (f.)",
+          "explanation": "eine Situation: ein Staat bringt eine Person in ihr Land zurück, weil sie in dem anderen Land nicht bleiben darf",
+          "id": "2"
+        },
+        {
+          "german": "geplant sein; etwas ist geplant",
+          "explanation": "man hat entschieden, dass man etwas machen will",
+          "id": "3"
+        },
+        {
+          "german": "Einwanderungszentrum, -zentren (n.)",
+          "explanation": "ein Gebäude: dort wohnen Menschen; sie sind in ein anderes Land gekommen und wollen dort leben",
+          "id": "4"
+        },
+        {
+          "german": "muslimisch",
+          "explanation": "so, dass die Religion von einer Person der Islam ist",
+          "id": "5"
+        },
+        {
+          "german": "Bürgerkrieg, -e (m.)",
+          "explanation": "eine Situation: ein Land ist nicht sicher, denn dort kämpfen viele Gruppen bzw. die Regierung mit Waffen gegeneinander",
+          "id": "6"
+        },
+        {
+          "german": "Gericht, -e (n.)",
+          "explanation": "eine Institution; sie entscheidet zum Beispiel: bekommt eine Person eine Strafe für etwas oder nicht",
+          "id": "7"
+        },
+        {
+          "german": "Völkermord an jemandem begehen",
+          "explanation": "sehr viele Menschen einer bestimmten Gruppe in einem Land töten",
+          "id": "8"
+        }
+      ]
+    },
+    {
+      "title": "Malaysia sucht wieder nach Flugzeugwrack",
+      "text": "Malaysia hat eine neue Suche nach einem Flugzeug begonnen. Es ist im Jahr 2014 vom Radar verschwunden. Die Firma Ocean Infinity sucht insgesamt 60 Tage lang im Indischen Ozean nach dem Wrack von Flug MH370. An Bord des Flugzeugs waren 239 Menschen. Sie waren auf dem Weg von Kuala Lumpur nach Peking. Man hat bisher nur Teile des Flugzeugs gefunden.\n\n",
+      "vocab": [
+        {
+          "german": "Radar, -e (n./m.)",
+          "explanation": "ein technisches System für z. B. Flugzeuge und Schiffe: man sieht damit, wo ein Flugzeug oder Schiff gerade ist",
+          "id": "9"
+        },
+        {
+          "german": "verschwinden",
+          "explanation": "plötzlich nicht mehr da sein; niemand weiß, wo jemand/etwas ist",
+          "id": "10"
+        },
+        {
+          "german": "insgesamt",
+          "explanation": "zusammen",
+          "id": "11"
+        },
+        {
+          "german": "Wrack, -s (n.)",
+          "explanation": "hier: ein kaputtes oder zerstörtes Flugzeug",
+          "id": "12"
+        },
+        {
+          "german": "an Bord",
+          "explanation": "in einem Flugzeug oder auf einem Schiff",
+          "id": "13"
+        },
+        {
+          "german": "auf dem Weg von … nach … sein",
+          "explanation": "hier: von … nach … reisen, aber noch nicht angekommen sein",
+          "id": "14"
+        },
+        {
+          "german": "bisher",
+          "explanation": "bis jetzt",
+          "id": "15"
+        }
+      ]
+    },
+    {
+      "title": "Bilder von neuem Weltraumteleskop",
+      "text": "Die NASA hat Bilder von einem neuen Weltraumteleskop veröffentlicht. Es heißt „Nancy-Grace-Roman-Teleskop“ und ist sehr leistungsstark: Damit kann man weit entfernte Galaxien und Sternennebel fotografieren. Ein Bild zeigt das Zentrum der Milchstraße mit etwa 300 Millionen Sternen. Das Teleskop ist seit August im Weltraum. Es ist etwa 1,5 Millionen Kilometer von der Erde entfernt.\n\n",
+      "vocab": [
+        {
+          "german": "Weltraumteleskop, -e (n.)",
+          "explanation": "ein Gerät: es ist außerhalb der Erde (im Weltraum); man kann damit sehr weit sehen und Planeten, Sterne und Galaxien fotografieren",
+          "id": "16"
+        },
+        {
+          "german": "etwas veröffentlichen",
+          "explanation": "hier: etwas öffentlich zeigen",
+          "id": "17"
+        },
+        {
+          "german": "leistungsstark",
+          "explanation": "so, dass ein Gerät besonders gut arbeitet",
+          "id": "18"
+        },
+        {
+          "german": "entfernt",
+          "explanation": "(weit) weg",
+          "id": "19"
+        },
+        {
+          "german": "Galaxie, -n (f.)",
+          "explanation": "eine sehr große Gruppe von Sternen und Planeten im Weltraum",
+          "id": "20"
+        },
+        {
+          "german": "Sternennebel, - (m.)",
+          "explanation": "eine große Wolke aus Gas und Staub im Weltraum: dort können neue Sterne entstehen",
+          "id": "21"
+        },
+        {
+          "german": "Milchstraße (f., nur Singular)",
+          "explanation": "unsere Galaxie: dort befinden sich die Sonne und die Erde",
+          "id": "22"
+        }
+      ]
+    }
+  ]
+}
