@@ -1,0 +1,124 @@
+{
+  "articleDate": "2026-12-16",
+  "articleLink": "https://learngerman.dw.com/de/16122026-kurz-und-leicht-nachrichten-zum-deutschlernen/a-80240312",
+  "articles": [
+    {
+      "title": "Erste Pläne der AfD-Regierung in Sachsen-Anhalt",
+      "text": "Ulrich Siegmund von der AfD, Deutschlands erster rechtsextremer Ministerpräsident seit 1945, hat gesagt: Er plant eine Arbeitsgruppe zur „Remigration“. Damit will er etwas gegen die angeblich „illegale und unkontrollierte Migration“ tun. Außerdem will er Sachsen-Anhalt aus dem öffentlich-rechtlichen Rundfunksystem Deutschlands herausnehmen.\n\n",
+      "vocab": [
+        {
+          "german": "AfD (f., nur Singular)",
+          "explanation": "kurz für: Alternative für Deutschland; eine rechtsradikale oder rechtsextreme politische Partei in Deutschland",
+          "id": "1"
+        },
+        {
+          "german": "rechtsextrem",
+          "explanation": "politisch sehr weit rechts: sehr nationalistisch, gegen bestimmte Gruppen von Menschen und gegen die Demokratie",
+          "id": "2"
+        },
+        {
+          "german": "Ministerpräsident, -en/Ministerpräsidentin, -nen",
+          "explanation": "hier: der Chef/die Chefin der Regierung in einem deutschen Bundesland",
+          "id": "3"
+        },
+        {
+          "german": "Remigration (f., nur Singular)",
+          "explanation": "ein rechtsextremer Begriff: Menschen, die von bestimmten Personen als fremd gesehen werden, sollen das Land verlassen",
+          "id": "4"
+        },
+        {
+          "german": "angeblich",
+          "explanation": "so, wie jemand behauptet oder gesagt hat: es ist aber vielleicht oder wahrscheinlich nicht wahr",
+          "id": "5"
+        },
+        {
+          "german": "Migration (f., nur Singular)",
+          "explanation": "ein Vorgang: Menschen kommen aus ihrem eigenen Land in ein anderes Land und wollen dort bleiben",
+          "id": "6"
+        },
+        {
+          "german": "öffentlich-rechtliches Rundfunksystem (n., nur Singular)",
+          "explanation": "hier: die Organisation der öffentlichen, nicht privaten Medien für alle Menschen in Deutschland; man kann sie immer nutzen, muss dafür aber pro Monat etwas Geld bezahlen",
+          "id": "7"
+        }
+      ]
+    },
+    {
+      "title": "Trump: keine Regeln zu KI",
+      "text": "Der US-Präsident Donald Trump hat auf dem G20-Gipfel in Florida gesagt, dass er keine internationalen Regeln zur Künstlichen Intelligenz will. Europäische Staats- und Regierungschefs wollten eigentlich eine stärkere Zusammenarbeit. Trump hat auch gesagt, dass er vielleicht mit China über mögliche Einschränkungen redet. Die beiden Länder wollen im Bereich der KI führen.\n\n",
+      "vocab": [
+        {
+          "german": "G20-Gipfel",
+          "explanation": "eine Veranstaltung: die Regierungschefs der 19 wichtigsten Wirtschaftsländer der Welt (und die Chefs der EU sowie der Afrikanischen Union) treffen sich und sprechen über bestimmte Themen",
+          "id": "8"
+        },
+        {
+          "german": "Regel, n (f.)",
+          "explanation": "die Ordnung oder Vorschrift, wie man etwas machen soll; hier auch: ein Gesetz",
+          "id": "9"
+        },
+        {
+          "german": "Künstliche Intelligenz (f., nur Singular)",
+          "explanation": "Computerprogramme: sie können selbstständig Dinge erkennen, lernen und entscheiden (Abkürzung: KI)",
+          "id": "10"
+        },
+        {
+          "german": "Staats- und Regierungschef, -s/Staats- und Regierungschefin, -nen",
+          "explanation": "der höchste Politiker/die höchste Politikerin eines Landes",
+          "id": "11"
+        },
+        {
+          "german": "Einschränkung, -en (f.)",
+          "explanation": "hier: eine Vereinbarung, dass man etwas nicht oder nur teilweise macht",
+          "id": "12"
+        },
+        {
+          "german": "Bereich, -e (m.)",
+          "explanation": "hier: ein bestimmtes Thema; ein Arbeitsfeld",
+          "id": "13"
+        },
+        {
+          "german": "führen",
+          "explanation": "hier: der oder die Erste sein",
+          "id": "14"
+        }
+      ]
+    },
+    {
+      "title": "Gefangenenaustausch zwischen Russland und der Ukraine",
+      "text": "Russland und die Ukraine haben 500 Gefangene ausgetauscht. Es ist der vielleicht  größte Austausch des Krieges. Die USA haben ihn vermittelt. Zu Weihnachten sollen sogar mehr als 3000 Gefangene nach Hause zurückkehren. Ein Ende des Krieges ist aber weiter nicht in Sicht.\n\n",
+      "vocab": [
+        {
+          "german": "Gefangene, -n (m./f.)",
+          "explanation": "eine Person: sie ist nicht frei; man hat sie an einen Ort gebracht, von dem sie nicht weggehen kann",
+          "id": "15"
+        },
+        {
+          "german": "jemanden/etwas aus|tauschen",
+          "explanation": "jemandem eine Person oder Sache (über-)geben und dafür jemanden oder bekommen (Substantiv: der Austausch)",
+          "id": "16"
+        },
+        {
+          "german": "Krieg, -e (m.)",
+          "explanation": "ein gewaltvoller Konflikt mit Waffen; der militärische Kampf zwischen mehreren Ländern",
+          "id": "17"
+        },
+        {
+          "german": "etwas vermitteln",
+          "explanation": "hier: anderen dabei helfen, eine Lösung für ein Problem oder einen Konflikt zu finden",
+          "id": "18"
+        },
+        {
+          "german": "zurück|kehren",
+          "explanation": "zurückgehen; wieder an einen Ort gehen",
+          "id": "19"
+        },
+        {
+          "german": "nicht in Sicht sein",
+          "explanation": "hier: wahrscheinlich nicht bald passieren",
+          "id": "20"
+        }
+      ]
+    }
+  ]
+}
